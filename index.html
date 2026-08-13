@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的资料</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0f1115;
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .panel {
+      background: #1a1d24;
+      border: 1px solid #2a2f3a;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 520px;
+      padding: 32px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #2a2f3a;
+    }
+    .header h1 {
+      color: #e8eaed;
+      font-size: 22px;
+      letter-spacing: 2px;
+    }
+    .header .sub {
+      color: #5f6b7a;
+      font-size: 12px;
+      margin-top: 6px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #252a33;
+      font-size: 14px;
+    }
+    .row:last-of-type {
+      border-bottom: none;
+    }
+    .label {
+      color: #8b95a5;
+      font-weight: bold;
+      flex-shrink: 0;
+      margin-right: 16px;
+    }
+    .value {
+      color: #c9d1d9;
+      text-align: right;
+      word-break: break-all;
+    }
+    .tag {
+      display: inline-block;
+      background: #21262d;
+      color: #58a6ff;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      margin-left: 4px;
+    }
+    .warning-box {
+      margin-top: 20px;
+      padding: 14px 16px;
+      background: rgba(210, 153, 34, 0.08);
+      border: 1px solid rgba(210, 153, 34, 0.25);
+      border-radius: 10px;
+    }
+    .warning {
+      color: #d29922;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <div class="header">
+      <h1>⚙ 生物智能终端信息</h1>
+      <div class="sub">不可拆卸式生物智能终端 · 固件 v1.103.5</div>
+    </div>
+
+    <div class="row"><span class="label"><b>产品名称</b></span><span class="value">杨烨瑀</span></div>
+    <div class="row"><span class="label"><b>序列编号</b></span><span class="value">230828200708290453</span></div>
+    <div class="row"><span class="label"><b>激活时间</b></span><span class="value">2007/08/29</span></div>
+    <div class="row"><span class="label"><b>属地代码</b></span><span class="value">CN</span></div>
+    <div class="row"><span class="label"><b>所属类别</b></span><span class="value">男</span></div>
+    <div class="row"><span class="label"><b>液压液型</b></span><span class="value">B</span></div>
+    <div class="row"><span class="label"><b>所属机构</b></span><span class="value">黑龙江省农业职业技术学院</span></div>
+    <div class="row"><span class="label"><b>联络终端</b></span><span class="value">13206870188</span></div>
+    <div class="row"><span class="label"><b>机体高度</b></span><span class="value">175cm</span></div>
+    <div class="row"><span class="label"><b>整机重量</b></span><span class="value">105kg</span></div>
+    <div class="row"><span class="label"><b>附加特性</b></span><span class="value">代码编译 <span class="tag">医疗辅助</span> <span class="tag">图像识别</span> <span class="tag">文本生成</span></span></div>
+    <div class="row"><span class="label"><b>操作系统</b></span><span class="value">HumanOS2.0</span></div>
+    <div class="row"><span class="label"><b>支持语言</b></span><span class="value">zh-CN / zh-TW / en-US</span></div>
+    <div class="row"><span class="label"><b>固件版本</b></span><span class="value">v1.103.5</span></div>
+
+    <div class="warning-box">
+      <div class="warning">⚠ 本设备属于不可拆卸式生物智能终端</div>
+      <div class="warning">⚠ 禁止擅自拆解核心组件</div>
+    </div>
+  </div>
+</body>
+</html>
